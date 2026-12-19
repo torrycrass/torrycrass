@@ -4,10 +4,11 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1200&color=58A6FF&center=true&vCenter=true&width=700&lines=whoami+%E2%86%92+security+exec+who+still+ships+code;uptime+%E2%86%92+25%2B+years+in+IT%2C+OT%2FICS%2C+state+government;cat+%2Fetc%2Forigin+%E2%86%92+was+going+to+be+an+astronomer;sudo+make+resilience+--whole-of-state" alt="typing animation" />
 
-![Founder](https://img.shields.io/badge/insomnisec-founder-0b1020?style=for-the-badge)
-![OT/ICS](https://img.shields.io/badge/OT%2FICS-14%20yrs-1f6feb?style=for-the-badge)
-![GIAC GCED](https://img.shields.io/badge/GIAC-GCED-b22222?style=for-the-badge)
-![BSides Charlotte](https://img.shields.io/badge/BSides%20Charlotte-board%20chair-6e40c9?style=for-the-badge)
+![insomnisec](https://img.shields.io/badge/insomnisec-founder-0b1020?style=for-the-badge)
+![BSides Charlotte](https://img.shields.io/badge/BSides-Charlotte-6e40c9?style=for-the-badge)
+![Astronomy](https://img.shields.io/badge/astronomy-still%20a%20thing-1f6feb?style=for-the-badge)
+![Security research](https://img.shields.io/badge/security-research-b22222?style=for-the-badge)
+![AI tooling](https://img.shields.io/badge/AI-tooling-0b7285?style=for-the-badge)
 
 </div>
 
@@ -28,6 +29,7 @@ torry@insomnisec:~$ ./about.sh
              MCPA, Cyber Shield
   origin     astronomy at KU (#rockchalk), isp, it, then security;
              also UW-M SOIS grad
+  off hours  astronomy, security research, AI tooling
   shell      Bash · Python · Some C/C++ for good measure
 ```
 
@@ -52,13 +54,13 @@ torry@insomnisec:~$ ./about.sh
 | 🎤 [events](https://github.com/torrycrass/events) | Slides, tools and labs from talks and training |
 | 🏭 PLC emulator *(currently closed source)* | Built for cyber exercises, so exercise teams can break something that isn't real |
 
-## 🧰 Loadout
+## 🔭 Currently tinkering with
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
-![Proxmox](https://img.shields.io/badge/Proxmox-E57000?style=flat-square&logo=proxmox&logoColor=white)
-![Elastic](https://img.shields.io/badge/ELK%2FHELK-005571?style=flat-square&logo=elastic&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+- Hacking telescope equipment
+- Interesting radio signal type research
+- Building tools for AI use, and using AI to optimize just about everything else
+- Varied security research
+- Astronomy, still, and the sky tonight (see the moon above)
 
 ## 📈 Activity
 
