@@ -2,9 +2,9 @@
 
 <img src="assets/observatory.png" alt="Retro BBS-style night scene: an observatory dome on a hill under a crescent moon" width="900" />
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b1020,100:1f6feb&height=150&section=header&text=Torry%20Crass&fontColor=e6edf3&fontSize=46&fontAlignY=40&desc=CISO%20%C2%B7%20OT%2FICS%20%C2%B7%20former%20future%20astronomer&descAlignY=64&descSize=16" alt="Torry Crass banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b1020,100:1f6feb&height=150&section=header&text=Torry%20Crass&fontColor=e6edf3&fontSize=46&fontAlignY=40&desc=Security%20executive%20and%20tinkerer.%20Tools%20for%20AI%2C%20security%20research%2C%20and%20astronomy%20on%20the%20side.%20Founder%2C%20insomnisec.%20aka%20plaintext.&descAlignY=64&descSize=12" alt="Torry Crass banner" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1200&color=58A6FF&center=true&vCenter=true&width=700&lines=whoami+%E2%86%92+security+exec+who+still+ships+code;uptime+%E2%86%92+25%2B+years+in+IT%2C+OT%2FICS%2C+state+government;cat+%2Fetc%2Forigin+%E2%86%92+was+going+to+be+an+astronomer;sudo+make+resilience+--whole-of-state" alt="typing animation" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1200&color=58A6FF&center=true&vCenter=true&width=700&lines=whoami+%E2%86%92+security+exec+who+still+ships+code;uptime+%E2%86%92+25%2B+years+in+IT%2C+security%2C+private+and+public+sectors;cat+%2Fetc%2Forigin+%E2%86%92+was+going+to+be+an+astronomer;sudo+make+resilience+--whole-of-state" alt="typing animation" />
 
 ![insomnisec](https://img.shields.io/badge/insomnisec-founder-0b1020?style=for-the-badge)
 ![BSides Charlotte](https://img.shields.io/badge/BSides-Charlotte-6e40c9?style=for-the-badge)
