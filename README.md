@@ -69,11 +69,6 @@ torry@insomnisec:~$ ./about.sh
 
 </div>
 
-## 🗄️ Archive status
-
-Not in the Arctic Code Vault. That was a one-time 2020 snapshot.
-Public repos here are still preserved through the GitHub Archive Program (Software Heritage, Internet Archive).
-
 <div align="center">
 
 [insomnisec.com](https://insomnisec.com) · [LinkedIn](https://www.linkedin.com/in/torrycrass) · [Bluesky](https://bsky.app/profile/torrycrass.bsky.social) · [Mastodon](https://defcon.social/@plaintext)
