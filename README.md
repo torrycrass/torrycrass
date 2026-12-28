@@ -38,12 +38,12 @@ torry@insomnisec:~$ ./about.sh
 ## 🌙 Tonight's sky
 
 <!--MOON:START-->
-🌖 **Waning Gibbous** · 88% lit · day 18.0 of 29.5
+🌖 **Waning Gibbous** · 80% lit · day 19.2 of 29.5
 
 ```text
-[██████████████████░░] 88%
+[████████████████░░░░] 80%
 ```
-<sub>Computed locally by a small script in this repo, last updated 2026-12-27 UTC. Approximate.</sub>
+<sub>Computed locally by a small script in this repo, last updated 2026-12-28 UTC. Approximate.</sub>
 <!--MOON:END-->
 
 ## 🔭 Repo side quests
