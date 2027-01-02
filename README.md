@@ -38,12 +38,12 @@ torry@insomnisec:~$ ./about.sh
 ## 🌙 Tonight's sky
 
 <!--MOON:START-->
-🌗 **Last Quarter** · 40% lit · day 23.1 of 29.5
+🌘 **Waning Crescent** · 30% lit · day 24.1 of 29.5
 
 ```text
-[████████░░░░░░░░░░░░] 40%
+[██████░░░░░░░░░░░░░░] 30%
 ```
-<sub>Computed locally by a small script in this repo, last updated 2027-01-01 UTC. Approximate.</sub>
+<sub>Computed locally by a small script in this repo, last updated 2027-01-02 UTC. Approximate.</sub>
 <!--MOON:END-->
 
 ## 🔭 Repo side quests
